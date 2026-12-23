@@ -1,0 +1,30 @@
+# Local lab data, captures, disk images and saved projects
+private/
+project-files/
+snapshots/
+*.gns3*
+*.qcow2
+*.vdi
+*.vmdk
+*.ova
+*.iso
+*.pcap*
+*.cap
+*.log
+*.tar*
+*.zip
+# Credentials and full course submissions
+.env*
+*.pem
+*.key
+*.p12
+*.docx
+*.pptx
+*.pdf
+# Local tooling
+__pycache__/
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

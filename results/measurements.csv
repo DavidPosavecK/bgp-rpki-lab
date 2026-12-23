@@ -1,0 +1,8 @@
+scenario,sent,received,loss_percent,mean_rtt_ms,evidence
+baseline,4,4,0,1.683,evidence/baseline-ping.png
+unprotected,2,0,100,,evidence/unprotected-ping.png
+rov,4,4,0,1.830,evidence/rov-ping.webp
+as-path,4,4,0,2.139,evidence/as-path-ping.png
+incident,4,0,100,,evidence/incident-ping.png
+recovered,4,4,0,2.493,evidence/recovered-ping.webp
+cleanup,4,4,0,2.716,evidence/cleanup-ping.png

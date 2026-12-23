@@ -1,0 +1,17 @@
+{
+  "slurmVersion": 1,
+  "validationOutputFilters": {
+    "prefixFilters": [],
+    "bgpsecFilters": []
+  },
+  "locallyAddedAssertions": {
+    "prefixAssertions": [
+      {
+        "asn": 65010,
+        "prefix": "198.51.100.0/24",
+        "maxPrefixLength": 24
+      }
+    ],
+    "bgpsecAssertions": []
+  }
+}
